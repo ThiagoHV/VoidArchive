@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Space Grotesk', system-ui, sans-serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    background-color: #07090d;
+    color: #f4f6f9;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Custom obsidian scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #07090d;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b222e;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2f3b50;
+}
+
+@keyframes pulseTarget {
+  0% {
+    box-shadow: 0 0 0 0 rgba(232, 213, 168, 0.35), 0 0 60px rgba(255, 255, 255, 0.12);
+    border-color: rgba(232, 213, 168, 0.55);
+  }
+  65% {
+    box-shadow: 0 0 0 12px rgba(232, 213, 168, 0), 0 0 40px rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.25);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(232, 213, 168, 0);
+    border-color: rgba(255, 255, 255, 0.09);
+  }
+}
+
+.target-highlight {
+  animation: pulseTarget 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes horizonExpand {
+  0% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0.85;
+  }
+}
+
+.animate-horizon-line {
+  animation: horizonExpand 1.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
