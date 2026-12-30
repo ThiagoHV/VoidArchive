@@ -113,13 +113,13 @@ export const GAMES: GameEntryData[] = [
     accent: '#cbd5e1',
     playUrl: 'https://zero-distance-git.vercel.app',
     repoUrl: 'https://github.com/ThiagoHV/ZeroDistance',
-    trailerUrl: '/media/zerodistance-trailer-v3.mp4',
+    trailerUrl: '/media/zerodistance-trailer-v4.mp4',
     posterUrl: '/media/zerodistance-mirage.webp',
     gallery: [
       {
-        src: '/media/zerodistance-mirage.webp',
-        tag: '5v5 · Mirage',
-        caption: '5v5 Competitive on Mirage — Purple AWP & Desert Eagle clutches with smoke grenades and C4 plant.',
+        src: '/media/zerodistance-howl.webp',
+        tag: '5v5 · Dust II',
+        caption: '5v5 Competitive on Dust II & Mirage — M4A4 Howl 5-kill Ace, AK-47 Wild Lotus triple & Purple AWP 230 HS.',
       },
       {
         src: '/media/zerodistance-bhop-live.webp',
