@@ -113,22 +113,23 @@ export const GAMES: GameEntryData[] = [
     accent: '#cbd5e1',
     playUrl: 'https://zero-distance-git.vercel.app',
     repoUrl: 'https://github.com/ThiagoHV/ZeroDistance',
-    posterUrl: '/media/zerodistance-01.webp',
+    trailerUrl: '/media/zerodistance-trailer.mp4',
+    posterUrl: '/media/zerodistance-mirage.webp',
     gallery: [
       {
-        src: '/media/zerodistance-01.webp',
-        tag: '5v5 · Dust II',
-        caption: '5v5 Competitive Plant Bomb on Dust II — full tactical bots, utilities & cloud MMR career.',
+        src: '/media/zerodistance-mirage.webp',
+        tag: '5v5 · Mirage',
+        caption: '5v5 Competitive on Mirage — Purple AWP & Desert Eagle clutches with smoke grenades and C4 plant.',
       },
       {
-        src: '/media/zerodistance-02.webp',
-        tag: 'Bhop Course',
-        caption: 'Custom 3D obsidian bunny-hop arena engineered for speed & air-strafe momentum.',
+        src: '/media/zerodistance-bhop-live.webp',
+        tag: 'Bhop · Egypt',
+        caption: 'High-speed Bunny Hop runs across Bhop Eazy V2 & Bhop Egypt spinning the Talon & Butterfly knives.',
       },
       {
-        src: '/media/zerodistance-03.webp',
-        tag: 'Surf & Movement',
-        caption: 'Interconnected multi-stage 3D movement & surf course running natively in WebGL.',
+        src: '/media/zerodistance-surf-live.webp',
+        tag: 'Surf · Kitsune',
+        caption: 'Silky 60fps neon ramp surfing on Surf Kitsune with boost rings and Butterfly Gamma Doppler P2.',
       },
       {
         src: '/media/zerodistance-04.webp',
@@ -173,7 +174,7 @@ export const GAMES: GameEntryData[] = [
     accent: '#cbd5e1',
     playUrl: 'https://project-chaos-thiagohv.vercel.app',
     repoUrl: 'https://github.com/ThiagoHV/ProjectChaos',
-    trailerUrl: '/media/projectchaos-trailer.mp4',
+    trailerUrl: '/media/projectchaos-trailer-v2.mp4',
     posterUrl: '/media/projectchaos-02.webp',
     gallery: [
       {
@@ -233,7 +234,7 @@ export const GAMES: GameEntryData[] = [
     year: '2026',
     accent: '#cbd5e1',
     playUrl: 'https://thiagohv.github.io/dodge/',
-    trailerUrl: '/media/spaceracer-trailer.mp4',
+    trailerUrl: '/media/spaceracer-trailer-v2.mp4',
     posterUrl: '/media/spaceracer-04.webp',
     gallery: [
       {
