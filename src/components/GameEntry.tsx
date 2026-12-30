@@ -103,7 +103,11 @@ export function GameEntry({ game, highlighted, onOpenLightbox }: GameEntryProps)
             <button
               type="button"
               onClick={handlePlayTrailer}
-              className="inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-semibold text-[#07090d] hover:bg-[#e8d5a8] transition-colors"
+              className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${
+                game.playUrl
+                  ? 'border border-white/15 bg-white/[0.06] text-white hover:border-[#e8d5a8]/55 hover:bg-white/[0.11]'
+                  : 'bg-white text-[#07090d] hover:bg-[#e8d5a8]'
+              }`}
             >
               <Film className="h-4 w-4" />
               {isPlaying ? 'Pause Trailer' : 'Watch 60fps Trailer'}
