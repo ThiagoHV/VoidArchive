@@ -113,7 +113,7 @@ export const GAMES: GameEntryData[] = [
     accent: '#cbd5e1',
     playUrl: 'https://zero-distance-git.vercel.app',
     repoUrl: 'https://github.com/ThiagoHV/ZeroDistance',
-    posterUrl: '/media/zerodistance.webp',
+    posterUrl: '/media/zerodistance-01.webp',
     gallery: [
       {
         src: '/media/zerodistance-01.webp',
@@ -174,7 +174,7 @@ export const GAMES: GameEntryData[] = [
     playUrl: 'https://project-chaos-thiagohv.vercel.app',
     repoUrl: 'https://github.com/ThiagoHV/ProjectChaos',
     trailerUrl: '/media/projectchaos-trailer.mp4',
-    posterUrl: '/media/projectchaos.webp',
+    posterUrl: '/media/projectchaos-02.webp',
     gallery: [
       {
         src: '/media/projectchaos-01.webp',
@@ -234,7 +234,7 @@ export const GAMES: GameEntryData[] = [
     accent: '#cbd5e1',
     playUrl: 'https://thiagohv.github.io/dodge/',
     trailerUrl: '/media/spaceracer-trailer.mp4',
-    posterUrl: '/media/spaceracer.webp',
+    posterUrl: '/media/spaceracer-04.webp',
     gallery: [
       {
         src: '/media/spaceracer-01.webp',
