@@ -113,7 +113,7 @@ export const GAMES: GameEntryData[] = [
     accent: '#cbd5e1',
     playUrl: 'https://zero-distance-git.vercel.app',
     repoUrl: 'https://github.com/ThiagoHV/ZeroDistance',
-    trailerUrl: '/media/zerodistance-trailer.mp4',
+    trailerUrl: '/media/zerodistance-trailer-v3.mp4',
     posterUrl: '/media/zerodistance-mirage.webp',
     gallery: [
       {
@@ -127,9 +127,9 @@ export const GAMES: GameEntryData[] = [
         caption: 'High-speed Bunny Hop runs across Bhop Eazy V2 & Bhop Egypt spinning the Talon & Butterfly knives.',
       },
       {
-        src: '/media/zerodistance-surf-live.webp',
-        tag: 'Surf · Kitsune',
-        caption: 'Silky 60fps neon ramp surfing on Surf Kitsune with boost rings and Butterfly Gamma Doppler P2.',
+        src: '/media/zerodistance-surf-v3.webp',
+        tag: 'Surf · Flow',
+        caption: 'Unbroken 60fps ramp flow — boost rings, 180° banked curve & canyon finish spinning Butterfly Gamma Doppler P2.',
       },
       {
         src: '/media/zerodistance-04.webp',
