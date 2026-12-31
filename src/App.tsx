@@ -5,6 +5,7 @@ import { createVoidSimState, HeroVoidCanvas } from './components/VoidUniverse';
 import { IntroOverlay } from './components/IntroOverlay';
 import { GameEntry } from './components/GameEntry';
 import { LightboxModal } from './components/LightboxModal';
+import { VoidMark } from './components/VoidMark';
 
 function getHashTargetId(): string | null {
   const raw = window.location.hash.replace(/^#/, '').trim().toLowerCase();
@@ -113,9 +114,7 @@ export default function App() {
             }}
             className="flex items-center gap-3 group"
           >
-            <span className="relative flex h-7 w-7 items-center justify-center rounded-full border border-[#e8d5a8]/45 bg-black shadow-[0_0_16px_rgba(232,213,168,0.22)]">
-              <span className="h-3.5 w-3.5 rounded-full bg-black ring-1 ring-white/50" />
-            </span>
+            <VoidMark className="h-9 w-9" />
             <span className="font-display text-sm sm:text-base font-bold tracking-tight text-white">
               Void Archive <span className="font-normal text-slate-400">of thv</span>
             </span>

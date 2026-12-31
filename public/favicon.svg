@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <!-- Deep obsidian squircle tile -->
+    <radialGradient id="bg" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#131a28"/>
+      <stop offset="62%" stop-color="#070a11"/>
+      <stop offset="100%" stop-color="#030407"/>
+    </radialGradient>
+
+    <!-- Soft metallic tile border -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#273244" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e8d5a8" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Silky gravitational lensing aura (champagne-gold inner rim -> silver haze) -->
+    <radialGradient id="lensing" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="54%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="59%" stop-color="#fff8e7" stop-opacity="0.95"/>
+      <stop offset="64%" stop-color="#f0d9a3" stop-opacity="0.72"/>
+      <stop offset="74%" stop-color="#e2e8f0" stop-opacity="0.26"/>
+      <stop offset="88%" stop-color="#94a3b8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Seamless silver-champagne accretion disk gradient (matching left/right endpoints) -->
+    <linearGradient id="diskOuter" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.65"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#f3deb0" stop-opacity="0.92"/>
+      <stop offset="82%" stop-color="#e2e8f0" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="diskCore" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.5"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#f7e7c2" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Soft glow filter for the incandescent front stream -->
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="clipBack">
+      <rect x="-40" y="-40" width="80" height="40"/>
+    </clipPath>
+    <clipPath id="clipFront">
+      <rect x="-40" y="0" width="80" height="40"/>
+    </clipPath>
+  </defs>
+
+  <!-- Obsidian squircle container -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.6"/>
+
+  <!-- Subtle distant starlight -->
+  <circle cx="13.5" cy="14.5" r="1.15" fill="#f8fafc" opacity="0.82"/>
+  <circle cx="51" cy="14" r="0.95" fill="#f3dfb1" opacity="0.85"/>
+  <circle cx="49.5" cy="50.5" r="1.05" fill="#cbd5e1" opacity="0.62"/>
+
+  <!-- Tilted Gargantua black hole system -->
+  <g transform="translate(32 32) rotate(-22)">
+    <!-- Back half of accretion ring (behind core) -->
+    <g clip-path="url(#clipBack)" opacity="0.78">
+      <ellipse cx="0" cy="0" rx="25.5" ry="8.4" fill="none" stroke="url(#diskOuter)" stroke-width="3.6" opacity="0.42"/>
+      <ellipse cx="0" cy="0" rx="25.5" ry="8.4" fill="none" stroke="url(#diskCore)" stroke-width="1.6"/>
+    </g>
+
+    <!-- Feathered gravitational lensing halo & photon crown -->
+    <circle cx="0" cy="0" r="22.5" fill="url(#lensing)"/>
+
+    <!-- Pitch-black singularity event horizon -->
+    <circle cx="0" cy="0" r="12.6" fill="#020306"/>
+
+    <!-- Razor-thin incandescent relativistic photon rim (brighter Doppler crescent on left) -->
+    <circle cx="0" cy="0" r="12.8" fill="none" stroke="#f4e0b2" stroke-width="0.95" opacity="0.75"/>
+    <path d="M -9.2 -8.9 A 12.8 12.8 0 0 0 -9.2 8.9" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.95"/>
+
+    <!-- Front half of accretion ring sweeping smoothly IN FRONT OF the event horizon -->
+    <g clip-path="url(#clipFront)" filter="url(#softGlow)">
+      <ellipse cx="0" cy="0" rx="25.5" ry="8.4" fill="none" stroke="url(#diskOuter)" stroke-width="3.8" opacity="0.58"/>
+      <ellipse cx="0" cy="0" rx="25.5" ry="8.4" fill="none" stroke="url(#diskCore)" stroke-width="1.85"/>
+    </g>
+  </g>
+</svg>
